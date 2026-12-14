@@ -37,6 +37,7 @@
 | **Multi-State ANPR & Vehicle Trajectory Engine** | City-wide multi-camera number plate recognition and vehicle tracking system | `YOLOv8` `ByteTrack` `PaddleOCR` `FastAPI` `Streamlit` | [GitHub Repo](https://github.com/priyanshu19032007/Multi-State-ANPR-Surveillance-RTO-Trajectory-Engine-prototype) |
 | **Rakshak AI** | AI-based Smart City Surveillance System prototype | `Python` `OpenCV` `Firebase` `Google AI Studio` | [GitHub Repo](https://github.com/priyanshu19032007/Rakshak_ai_-prototype-) |
 | **AirNest AI** | Live climate and weather detection application integrated with Gemini | `Next.js` `TypeScript` `Google Gemini` `Tailwind CSS` | [GitHub Repo](https://github.com/priyanshu19032007/AirNest-Ai-for-Air-Quality) · [Live App](https://air-nest-ai.vercel.app/) |
+| **SmartVoter** | Political campaign poster face analyzer with duplicate face collapsing and multilingual poster text extraction | `FastAPI` `InsightFace` `SQLite` `Gemini` `Groq` | [GitHub Repo](https://github.com/priyanshu19032007/SmartVoter) |
 
 <br />
 
